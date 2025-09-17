@@ -1,4 +1,4 @@
-# VSCode Auto Esc
+# VSCodeVIM Auto Esc
 
 A Visual Studio Code extension that automatically escapes Insert mode when changes between pages/tabs.
 

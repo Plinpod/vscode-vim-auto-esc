@@ -1,6 +1,6 @@
 {
-    "name": "vscode-auto-esc",
-    "displayName": "Auto ESC on Tab Focus",
+    "name": "vscode-vim-auto-esc",
+    "displayName": "Vim Auto ESC on Tab Focus",
     "version": "0.0.2",
     "description": "Forces VSCodeVim into Normal mode whenever you switch editors",
     "main": "extension.js",
